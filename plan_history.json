@@ -1,59 +1,5 @@
 [
   {
-    "week_of": "2026-06-15",
-    "generated": "2026-06-14",
-    "phase": "build",
-    "planned_tss": 143,
-    "last_7d_actual_tss": 0,
-    "last_28d_actual_tss": 79,
-    "ftp": 177,
-    "lthr": 173,
-    "sessions": [
-      {
-        "day": "Monday",
-        "sport": "cycling_indoor",
-        "name": "Aerobic Spin Reactivation",
-        "planned_tss": 18,
-        "focus": "Restart the aerobic engine, easy and consistent"
-      },
-      {
-        "day": "Tuesday",
-        "sport": "running",
-        "name": "Easy Aerobic Run",
-        "planned_tss": 20,
-        "focus": "Weekly running stimulus, aerobic base, leg turnover"
-      },
-      {
-        "day": "Wednesday",
-        "sport": "cycling_indoor",
-        "name": "Sweet-Spot Intro",
-        "planned_tss": 25,
-        "focus": "First structured effort \u2014 sweet-spot stimulus, sub-threshold"
-      },
-      {
-        "day": "Thursday",
-        "sport": "cycling_indoor",
-        "name": "Active Recovery Spin",
-        "planned_tss": 12,
-        "focus": "Flush the legs, keep movement, add zero fatigue"
-      },
-      {
-        "day": "Friday",
-        "sport": "strength",
-        "name": "Lower Body and Core",
-        "planned_tss": 18,
-        "focus": "Leg strength, posterior chain, core stability \u2014 shoulder fully unloaded"
-      },
-      {
-        "day": "Saturday",
-        "sport": "cycling_indoor",
-        "name": "Longer Aerobic Ride",
-        "planned_tss": 50,
-        "focus": "Build aerobic volume, metabolic base, fat-burning Z2 stimulus"
-      }
-    ]
-  },
-  {
     "week_of": "2026-06-22",
     "generated": "2026-06-16",
     "phase": "peak",
@@ -483,6 +429,46 @@
         "name": "Easy Aerobic Run",
         "planned_tss": 12,
         "focus": "Tissue loading and aerobic continuity via Z1\u2013Z2 easy running; re-introduces impact and eccentric leg loading gradually after deload, supports fat oxidation"
+      }
+    ]
+  },
+  {
+    "week_of": "2026-12-28",
+    "generated": "2026-12-21",
+    "phase": "build",
+    "planned_tss": 44,
+    "last_7d_actual_tss": 0,
+    "last_28d_actual_tss": 0,
+    "ftp": 177,
+    "lthr": 173,
+    "sessions": [
+      {
+        "day": "Monday",
+        "sport": "cycling_indoor",
+        "name": "Easy Spin",
+        "planned_tss": 10,
+        "focus": "Aerobic maintenance at low cardiac cost; parasympathetic activation to support HRV recovery"
+      },
+      {
+        "day": "Wednesday",
+        "sport": "running",
+        "name": "Easy Run",
+        "planned_tss": 13,
+        "focus": "Aerobic base stimulus and running economy maintenance without accumulating fatigue"
+      },
+      {
+        "day": "Friday",
+        "sport": "strength",
+        "name": "Lower Body & Core \u2014 Shoulder-Safe",
+        "planned_tss": 10,
+        "focus": "Posterior chain loading and single-leg stability for running/cycling transfer; core anti-extension \u2014 zero shoulder stress"
+      },
+      {
+        "day": "Sunday",
+        "sport": "cycling_indoor",
+        "name": "Easy Spin \u2014 Aerobic Flush",
+        "planned_tss": 11,
+        "focus": "End-of-week aerobic consolidation and active recovery; clear metabolic by-products from strength session without adding neural fatigue"
       }
     ]
   }

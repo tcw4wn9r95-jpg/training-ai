@@ -1,21 +1,21 @@
 [
   {
     "day": "Monday",
-    "date": "2026-08-17",
+    "date": "2026-12-28",
     "sport": "cycling_indoor",
-    "name": "Aerobic Base Ride",
+    "name": "Easy Spin",
     "total_duration_secs": 1800,
-    "planned_tss": 17,
-    "focus": "Re-establish aerobic base and fat-oxidation stimulus at Z2 after deload period; mitochondrial density without tissue overload",
+    "planned_tss": 10,
+    "focus": "Aerobic maintenance at low cardiac cost; parasympathetic activation to support HRV recovery",
     "warmup_exercises": [
+      {
+        "name": "Ankle Circles"
+      },
       {
         "name": "Hip Circles"
       },
       {
         "name": "Bodyweight Squat"
-      },
-      {
-        "name": "Ankle Circles"
       }
     ],
     "cooldown_stretches": [
@@ -23,133 +23,119 @@
         "name": "Hip Flexor Stretch"
       },
       {
-        "name": "Figure Four Stretch"
+        "name": "Standing Quad Stretch"
       },
       {
-        "name": "Lower Back Stretch"
+        "name": "Seated Hamstring Stretch"
       }
     ],
     "steps": [
       {
         "type": "warmup",
-        "duration_secs": 300,
+        "duration_secs": 180,
         "target_type": "power",
-        "target_low": 70,
-        "target_high": 100,
-        "description": "Z1 easy spin, 70\u2013100W, cadence 80\u201390 rpm \u2014 wake legs up gradually, no pressure"
+        "target_low": 50,
+        "target_high": 88,
+        "description": "Very easy pedalling below Z1 (<88W), legs loose, no tension, joints lubricating"
       },
       {
         "type": "interval",
-        "duration_secs": 1200,
+        "duration_secs": 1320,
         "target_type": "power",
         "target_low": 106,
         "target_high": 141,
-        "description": "Z2 aerobic base, 106\u2013141W, cadence 85\u201395 rpm, conversational effort, HR 146\u2013162 bpm \u2014 if HR drifts above 162 bpm ease off watts"
+        "description": "Z2 aerobic 106-141W, 90-95 rpm, HR ceiling 162bpm \u2014 conversational effort throughout"
       },
       {
         "type": "cooldown",
         "duration_secs": 300,
         "target_type": "power",
-        "target_low": 60,
-        "target_high": 100,
-        "description": "Z1 easy spin, drop HR below 130 bpm before stopping"
+        "target_low": 50,
+        "target_high": 88,
+        "description": "Wind down below Z1 (<88W), let HR fall below 130bpm before stopping"
       }
     ]
   },
   {
     "day": "Wednesday",
-    "date": "2026-08-19",
-    "sport": "cycling_indoor",
-    "name": "Sweet-Spot 3\u00d75min",
+    "date": "2026-12-30",
+    "sport": "running",
+    "name": "Easy Run",
     "total_duration_secs": 1800,
-    "planned_tss": 22,
-    "focus": "Sweet-spot training at 88\u201395% FTP drives high-end aerobic adaptation and FTP development; highest-quality stimulus achievable in 30 min after layoff",
+    "planned_tss": 13,
+    "focus": "Aerobic base stimulus and running economy maintenance without accumulating fatigue",
     "warmup_exercises": [
-      {
-        "name": "Hip Circles"
-      },
       {
         "name": "Leg Swings"
       },
       {
-        "name": "Bodyweight Squat"
+        "name": "Walking Knee Hugs"
+      },
+      {
+        "name": "Ankle Rolls"
       }
     ],
     "cooldown_stretches": [
       {
-        "name": "Hip Flexor Stretch"
+        "name": "Standing Calf Stretch"
       },
       {
-        "name": "Seated Hamstring Stretch"
+        "name": "Standing Quad Stretch"
       },
       {
-        "name": "Figure Four Stretch"
+        "name": "Hamstring Stretch"
       }
     ],
     "steps": [
       {
         "type": "warmup",
-        "duration_secs": 360,
-        "target_type": "power",
-        "target_low": 70,
-        "target_high": 155,
-        "description": "Progressive build: 2 min Z1 70\u2013100W \u2192 2 min Z2 110\u2013130W \u2192 2 min Z3 142\u2013155W; cadence 85\u201390 rpm throughout"
+        "duration_secs": 480,
+        "target_type": "pace",
+        "target_low": 480,
+        "target_high": 420,
+        "description": "Walk 5 min then very easy jog below Z1 (<145bpm, >7:00/km), settle into rhythm"
       },
       {
-        "type": "repeat",
-        "repeat_count": 3,
-        "steps": [
-          {
-            "type": "interval",
-            "duration_secs": 300,
-            "target_type": "power",
-            "target_low": 156,
-            "target_high": 168,
-            "description": "Sweet-spot Z3\u2013Z4 boundary, 156\u2013168W (88\u201395% FTP), cadence 90+ rpm, HR 163\u2013175 bpm \u2014 keep watts even, avoid surging"
-          },
-          {
-            "type": "recovery",
-            "duration_secs": 120,
-            "target_type": "power",
-            "target_low": 70,
-            "target_high": 90,
-            "description": "Z1 easy spin, 70\u201390W \u2014 let HR drop back toward 145 bpm before next rep"
-          }
-        ]
+        "type": "interval",
+        "duration_secs": 1080,
+        "target_type": "pace",
+        "target_low": 405,
+        "target_high": 375,
+        "description": "Z2 aerobic run 6:15-6:45/km, HR 146-162bpm \u2014 if HR rises above 162 on a hill, slow to Z1 pace; zone over pace"
       },
       {
         "type": "cooldown",
-        "duration_secs": 300,
-        "target_type": "power",
-        "target_low": 60,
-        "target_high": 100,
-        "description": "Z1 easy spin, reduce HR below 130 bpm, pedal lightly"
+        "duration_secs": 240,
+        "target_type": "pace",
+        "target_low": 540,
+        "target_high": 480,
+        "description": "Walk cooldown, let HR return below 120bpm, no strides or pickups"
       }
     ]
   },
   {
     "day": "Friday",
-    "date": "2026-08-21",
+    "date": "2027-01-01",
     "sport": "strength",
-    "name": "Lower Body & Core \u2014 Re-Entry",
+    "name": "Lower Body & Core \u2014 Shoulder-Safe",
     "total_duration_secs": 1800,
-    "planned_tss": 5,
-    "focus": "Posterior chain and single-leg strength to support cycling mechanics and metabolic health; conservative 2-round re-entry after deload, shoulder-modified throughout",
-    "notes": "2 rounds: Goblet Squat 12 reps @ 16 kg \u2192 RDL 10 reps @ 16 kg (both hands) \u2192 TRX Split Squat 10 reps per leg (bodyweight) \u2192 Banded Glute Bridge 15 reps \u2192 Forearm Plank 40s hold. Rest 60s between exercises, 90s between rounds. RIR 2\u20133 on all loaded moves. Zero overhead loading \u2014 shoulder fully protected.",
+    "planned_tss": 10,
+    "focus": "Posterior chain loading and single-leg stability for running/cycling transfer; core anti-extension \u2014 zero shoulder stress",
+    "notes": "2 rounds: 10x goblet squat 16kg (3s descent, full depth), 10x Romanian deadlift 2x11kg, 8/leg TRX split squat BW, 15x banded glute bridge (2s squeeze at top), 8/side dead bug BW. 60s rest between exercises, 90s between rounds. RIR 3-4 on all sets. No overhead, no pressing \u2014 shoulder stays out of the equation. Stop goblet squat if shoulder complains and substitute bodyweight squat.",
     "exercises": [
       {
         "name": "Goblet Squat",
-        "reps": 12,
+        "reps": 10,
         "weight_kg": 16
       },
       {
         "name": "Romanian Deadlift",
         "reps": 10,
-        "weight_kg": 16
+        "weight_kg": 11
       },
       {
         "name": "TRX Split Squat",
-        "reps": 10,
+        "reps": 8,
         "side": true
       },
       {
@@ -157,8 +143,9 @@
         "reps": 15
       },
       {
-        "name": "Forearm Plank",
-        "hold_s": 40
+        "name": "Dead Bug",
+        "reps": 8,
+        "side": true
       }
     ],
     "warmup_exercises": [
@@ -190,74 +177,125 @@
       {
         "type": "warmup",
         "duration_secs": 300,
-        "description": "Leg swings 10 reps each direction per side, hip circles 10 each direction, bodyweight squats 15 slow reps with 2s pause at bottom"
+        "description": "Leg swings 10 each direction each leg, hip circles 10 each leg, 10x slow bodyweight squat with 3s pause at bottom \u2014 activate glutes and mobilise hips before loading"
       },
       {
-        "type": "interval",
-        "duration_secs": 1260,
-        "description": "2 rounds: Goblet Squat 12 reps @ 16 kg \u2192 Romanian Deadlift 10 reps @ 16 kg \u2192 TRX Split Squat 10 reps per leg (BW) \u2192 Banded Glute Bridge 15 reps \u2192 Forearm Plank 40s. Rest 60s between exercises, 90s between rounds"
+        "type": "repeat",
+        "repeat_count": 2,
+        "steps": [
+          {
+            "type": "interval",
+            "duration_secs": 300,
+            "description": "Goblet Squat 10 reps @ 16kg \u2014 3s descent, full depth, drive through heel; then 60s rest"
+          },
+          {
+            "type": "recovery",
+            "duration_secs": 60,
+            "description": "60s standing rest between exercises"
+          },
+          {
+            "type": "interval",
+            "duration_secs": 240,
+            "description": "Romanian Deadlift 10 reps @ 2\u00d711kg \u2014 hinge at hip, soft knee, feel hamstring load; then 60s rest"
+          },
+          {
+            "type": "recovery",
+            "duration_secs": 60,
+            "description": "60s standing rest between exercises"
+          },
+          {
+            "type": "interval",
+            "duration_secs": 240,
+            "description": "TRX Split Squat 8 reps per leg \u2014 rear foot in TRX strap, front foot forward, vertical torso; then 60s rest"
+          },
+          {
+            "type": "recovery",
+            "duration_secs": 60,
+            "description": "60s standing rest between exercises"
+          },
+          {
+            "type": "interval",
+            "duration_secs": 180,
+            "description": "Banded Glute Bridge 15 reps \u2014 band above knees, squeeze and hold 2s at top; then 60s rest"
+          },
+          {
+            "type": "recovery",
+            "duration_secs": 60,
+            "description": "60s rest between exercises"
+          },
+          {
+            "type": "interval",
+            "duration_secs": 180,
+            "description": "Dead Bug 8 reps per side \u2014 opposite arm/leg extension, lower back stays flat on floor throughout"
+          },
+          {
+            "type": "recovery",
+            "duration_secs": 90,
+            "description": "90s rest between rounds"
+          }
+        ]
       },
       {
         "type": "cooldown",
-        "duration_secs": 240,
-        "description": "Hip flexor stretch 30s per side, supine hamstring stretch 30s per side, figure-four glute stretch 30s per side, child's pose 45s"
+        "duration_secs": 300,
+        "description": "Hip flexor stretch 60s each side, supine hamstring stretch with band 45s each side, figure-four glute stretch 45s each side, child's pose 60s"
       }
     ]
   },
   {
     "day": "Sunday",
-    "date": "2026-08-23",
-    "sport": "running",
-    "name": "Easy Aerobic Run",
+    "date": "2027-01-03",
+    "sport": "cycling_indoor",
+    "name": "Easy Spin \u2014 Aerobic Flush",
     "total_duration_secs": 1800,
-    "planned_tss": 12,
-    "focus": "Tissue loading and aerobic continuity via Z1\u2013Z2 easy running; re-introduces impact and eccentric leg loading gradually after deload, supports fat oxidation",
+    "planned_tss": 11,
+    "focus": "End-of-week aerobic consolidation and active recovery; clear metabolic by-products from strength session without adding neural fatigue",
     "warmup_exercises": [
-      {
-        "name": "Leg Swings"
-      },
       {
         "name": "Ankle Circles"
       },
       {
-        "name": "High Knees"
+        "name": "Hip Circles"
+      },
+      {
+        "name": "Seated Hip Flexor Stretch"
       }
     ],
     "cooldown_stretches": [
       {
-        "name": "Standing Quad Stretch"
+        "name": "Hip Flexor Stretch"
       },
       {
-        "name": "Calf Stretch"
+        "name": "Figure Four Glute Stretch"
       },
       {
-        "name": "Seated Hamstring Stretch"
+        "name": "Lower Back Rotation Stretch"
       }
     ],
     "steps": [
       {
         "type": "warmup",
-        "duration_secs": 300,
-        "target_type": "pace",
-        "target_low": 600,
-        "target_high": 480,
-        "description": "3 min brisk walk \u2192 2 min very easy jog building to Z1; HR below 145 bpm; include leg swings, ankle circles, slow high knees"
+        "duration_secs": 180,
+        "target_type": "power",
+        "target_low": 50,
+        "target_high": 88,
+        "description": "Very easy pedalling below Z1 (<88W), loosen legs from Friday's strength work"
       },
       {
         "type": "interval",
         "duration_secs": 1320,
-        "target_type": "pace",
-        "target_low": 540,
-        "target_high": 405,
-        "description": "Z1\u2013Z2 easy continuous run, > 6:45/km, HR 130\u2013162 bpm \u2014 if HR climbs toward 162 bpm slow down or walk briefly; flat terrain, no hills"
+        "target_type": "power",
+        "target_low": 95,
+        "target_high": 130,
+        "description": "Z1-Z2 easy flush 95-130W, 88-94 rpm, HR ceiling 155bpm \u2014 this is gentler than Monday's ride; free-spinning legs, no forcing"
       },
       {
         "type": "cooldown",
-        "duration_secs": 180,
-        "target_type": "pace",
-        "target_low": 700,
-        "target_high": 600,
-        "description": "Easy walk to bring HR below 120 bpm before stopping"
+        "duration_secs": 300,
+        "target_type": "power",
+        "target_low": 50,
+        "target_high": 88,
+        "description": "Wind down to below Z1 (<88W), HR below 125bpm before stopping"
       }
     ]
   }

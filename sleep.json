@@ -70,5 +70,23 @@
     "light_h": 5.78,
     "rem_h": 0.98,
     "awake_h": 0.3
+  },
+  {
+    "date": "2026-12-20",
+    "score": 37,
+    "duration_h": 4.99,
+    "deep_h": 0.78,
+    "light_h": 4.22,
+    "rem_h": 0.0,
+    "awake_h": 0.02
+  },
+  {
+    "date": "2026-12-21",
+    "score": 44,
+    "duration_h": 7.93,
+    "deep_h": 1.53,
+    "light_h": 5.72,
+    "rem_h": 0.68,
+    "awake_h": 0.73
   }
 ]
