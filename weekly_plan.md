@@ -1,14 +1,14 @@
-# Training Plan — Week of 28 December 2026
+# Training Plan — Week of 21 December 2026
 
 **Generated:** 21 December 2026  
 **Available days:** Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday  
 
 ---
 
-# Training Plan — Week of 28 December 2026
+# Training Plan — Week of 21 December 2026
 
-**Generated:** 27 December 2026
-**Phase:** Build — Week 27 of the training journey
+**Generated:** 21 December 2026
+**Phase:** Base — Week 1 of a fresh training arc
 **Available days:** Mon–Sun (all up to 30 min)
 **Hard limit:** 4 sessions
 
@@ -16,95 +16,97 @@
 
 > **Coach's note — read this first, Diego.**
 >
-> I'm going to be straight with you: the recovery data this week is a warning sign we cannot ignore. Your HRV is sitting 23% below your personal baseline at 32.9ms. Your resting HR has crept up to 68bpm against a 61.6bpm baseline — that's a meaningful drift upward. Your Body Battery is peaking at just 47. And your sleep score has averaged 42/100 across the last seven nights, with six of those nights scoring under 65. This is not a picture of a recovered athlete ready to push — this is a picture of a nervous system under stress.
+> I want to be completely transparent with you before you look at a single session. Your body is telling us something important right now, and I'm not going to paper over it with a generic "Week 1" plan.
 >
-> Here's the honest coaching call: even though the calendar says "build week," and even though the periodisation arc calls for raising TSS, the data says we do not do that this week. The rule is simple — suppressed HRV plus rising resting HR means we pull intensity, reduce volume, and prioritise easy work. Adaptation happens during recovery. Piling load onto a fatigued system doesn't build fitness; it accumulates debt.
+> Your HRV is 32.9ms — that's 23% below your personal baseline of ~43ms. Your resting HR has climbed to 68bpm against a baseline of 61.6bpm. Your Body Battery is peaking at just 47. And your sleep score has averaged 42/100 across the last seven nights, with six of those seven nights scoring under 65. That is a consistent pattern of poor recovery, not a one-off bad night. This matters enormously for how we start.
 >
-> **This week's target: ~38 TSS.** That is a conservative, body-first week. All four sessions will be short, low-stress, and aerobic. No threshold work. No quality intervals. The goal is to show up, move consistently, protect the shoulder, and give your nervous system the gentle stimulus it needs to start trending back toward baseline. When your HRV climbs back toward 43ms and your resting HR settles back under 63bpm, we build. Not before.
+> The good news: you're starting fresh, which means there's no accumulated training fatigue to manage — the stress we're seeing in the data is life stress, sleep debt, or both. The right response isn't to pile on training load. The right response is to use training as a tool that supports recovery, not one that competes with it. Short, easy aerobic work at this stage genuinely helps — it stimulates circulation, supports sleep quality over time, and begins building the aerobic base we need. What it cannot do is be intense, long, or piled on back-to-back days.
 >
-> The bigger picture: you are 27 weeks into this journey. Consistency over the next 4–8 weeks matters far more than any single hard session. Keep showing up. Keep it easy. Trust the process.
+> **This week's target: ~38 TSS.** Four sessions, all short (≤30 min), nothing hard. Three easy cycling sessions to build aerobic habit without taxing the nervous system, and one gentle strength session protecting your shoulder. No running this week — we'll introduce it next week when recovery metrics improve. Rest days between every session where possible. This is the right foundation.
 
 ---
 
-### Monday 28 December — Easy Spin
+### Monday — Easy Aerobic Spin
 
-**Sport:** Cycling indoor
-**Duration:** 30 min | **Planned TSS:** 10 | **Focus:** Aerobic maintenance at low cardiac cost; parasympathetic activation to nudge HRV recovery
+**Sport:** Indoor Cycling
+**Duration:** 30 min | **Planned TSS:** 11 | **Focus:** Parasympathetic stimulation and aerobic base activation — low-intensity Z2 riding to begin building mitochondrial density without adding stress to an under-recovered nervous system
 
 #### Warm-up
-- 3 min very easy pedalling, <88W (below Z1), legs only, no tension. Just get the blood moving and joints lubricated.
+- 5 min easy spin at 70–80 rpm, **50–80W (Z1)** — just get the legs moving, no pressure, let HR settle
 
 #### Main set
-- 22 min steady Z2 aerobic: 106–141W, targeting 90–95 rpm cadence. This should feel genuinely comfortable — you could hold a conversation. If HR climbs above 162bpm at any point, back off the watts. Heart rate is the ceiling today, not the floor.
+- 20 min steady **Z2 aerobic riding: 106–141W**, targeting the lower half of that range (106–120W) given current recovery status
+- Cadence 85–90 rpm, breathing comfortable, able to hold a full sentence
+- HR should drift to 146–158 bpm and stabilise — if it climbs above 162, back off power slightly
 
 #### Cool-down
-- 5 min easy spin winding down, dropping to <88W. Let HR fall below 130bpm before you stop.
+- 5 min easy spin winding down to **50–70W**, cadence free, HR dropping back toward resting
 
-**Coach notes:** This is a "movement medicine" session — the purpose is circulation, not adaptation stress. Resist the urge to push harder because it feels easy. Easy is the point.
+**Coach notes:** This session is not about fitness gains today — it's about re-establishing the habit and gently nudging your aerobic system awake. Keep it genuinely easy; the temptation to push harder when it feels comfortable is exactly what we're resisting this week. If your legs feel heavy or HR is elevated from the first pedal stroke, shorten the main set to 15 min and call it a win.
 
 ---
 
-### Wednesday 30 December — Easy Run
+### Wednesday — Easy Aerobic Spin
 
-**Sport:** Running
-**Duration:** 30 min | **Planned TSS:** 13 | **Focus:** Aerobic base stimulus; ground contact and running economy maintenance without accumulating fatigue
+**Sport:** Indoor Cycling
+**Duration:** 30 min | **Planned TSS:** 11 | **Focus:** Aerobic base consolidation — repeat Z2 stimulus to reinforce mitochondrial and capillary adaptations started Monday, with one day's rest between to allow recovery
 
 #### Warm-up
-- 5 min walk, gradually picking up to a slow shuffle. Dynamic drills: leg swings (10 each leg), walking knee hugs (10 each), ankle rolls (10 each). Then 3 min very easy jogging below 145bpm to settle into rhythm.
+- 5 min easy spin at 70–80 rpm, **50–80W (Z1)** — progressive build, no urgency
 
 #### Main set
-- 18 min continuous Z2 aerobic running: pace 6:15–6:45/km, HR 146–162bpm. Keep it truly conversational. If the pace needs to slow to Z1 (above 7:00/km) to keep HR in zone on hills or due to fatigue — that is correct. Zone first, pace second today.
+- 20 min steady **Z2 aerobic riding: 106–141W**
+- Same approach as Monday: aim for the lower-middle range, 110–125W, smooth cadence 85–90 rpm
+- Use this session to find your rhythm — notice how your body feels compared to Monday. HR at same power should be similar or slightly lower if you're recovering well
 
 #### Cool-down
-- 4 min walk back to resting. Full stop — no strides, no pickups.
+- 5 min easy spin, **50–70W**, winding down
 
-**Coach notes:** This is your one weekly run. Keep it flat if possible — no need to introduce gradient stress this week. Focus on relaxed form: shoulders down, light foot strike, easy breathing.
+**Coach notes:** Two easy aerobic sessions separated by a rest day is the entire stimulus we need this week for cycling. Notice whether HR at the same power is tracking lower, the same, or higher than Monday — that's your readiness signal for the rest of the week. Don't skip the cool-down; five minutes of easy spinning clears lactate and signals the nervous system to shift into recovery mode.
 
 ---
 
-### Friday 2 January — Strength: Lower Body & Core (Shoulder-Safe)
+### Friday — Lower Body & Core Strength
 
 **Sport:** Strength
-**Duration:** 30 min | **Planned TSS:** 10 | **Focus:** Posterior chain loading and single-leg stability to build running/cycling transfer; core anti-extension for spinal load tolerance — zero shoulder stress
+**Duration:** 30 min | **Planned TSS:** 10 | **Focus:** Neuromuscular recruitment and posterior chain strength — compound lower-body movements to build the hip extension and single-leg stability that directly transfers to cycling power, with shoulder-safe loading throughout
 
 #### Warm-up
-- 5 min: Leg swings (10 each direction, each leg), hip circles (10 each leg), bodyweight squats × 10 slow with a 3-second pause at the bottom. Purpose: activate glutes and mobilise hips before loading.
+- 3 min of: leg swings (10 each direction, each leg) → hip circles (10 each direction) → slow bodyweight squats (10 reps, full depth, 3 sec down) — this sequence mobilises the hips, activates glutes, and prepares the knee and ankle joints before loading
 
 #### Main set
-- 2 rounds of the following circuit (not 3 — conservative given recovery status). Take 60 seconds rest between exercises, 90 seconds between rounds.
+**2 rounds** of the following circuit. Rest 60 seconds between exercises, 90 seconds between rounds. This is intentionally conservative — 2 rounds only. Week 1 with low recovery metrics is not the time to test limits; it's the time to establish movement quality and gauge response.
 
-| Exercise | Sets × Reps | Load | Notes |
-|---|---|---|---|
-| Goblet Squat | 2 × 10 | 16kg dumbbell | Slow 3s descent, full depth, drive through heel |
-| Romanian Deadlift (DB) | 2 × 10 | 2 × 11kg (one in each hand) | Hinge at hip, soft knee, feel hamstring load |
-| TRX Split Squat | 2 × 8 per leg | Bodyweight via TRX | Rear foot in TRX strap, front foot forward, vertical torso |
-| Banded Glute Bridge | 2 × 15 | Resistance band above knees | Squeeze glutes at top, hold 2 seconds |
-| Dead Bug | 2 × 8 per side | Bodyweight | Opposite arm/leg extension, lower back stays flat on floor |
-
-**Note on shoulder:** No pressing, no pulling, no overhead work. The goblet squat hold is a cradle grip at chest — stop immediately if the shoulder complains and substitute a bodyweight squat.
+1. **Goblet Squat** — 10 reps @ 11 kg | Full depth, chest tall, knees tracking over toes, 2 sec descent. The goblet load keeps the shoulder in a safe neutral position.
+2. **Romanian Deadlift (Dumbbell)** — 10 reps @ 11 kg (one dumbbell per hand) | Hip hinge pattern, soft knee, feel the hamstring stretch at the bottom. This is the primary posterior chain driver.
+3. **TRX Split Squat** — 8 reps per leg | Rear foot in TRX handles, front foot planted. Lower slowly under control — this is single-leg stability work that maps directly to the cycling pedal stroke.
+4. **Glute Bridge** — 15 reps bodyweight | Feet flat, drive hips to full extension, squeeze at the top for 1 sec. No band this week — keep it simple and controlled while learning the pattern.
+5. **Dead Bug** — 8 reps per side | Lie on back, arms vertical, knees at 90°. Lower opposite arm and leg toward floor while pressing low back into the mat. Anti-extension core stability — transfers directly to a stable cycling and running posture.
 
 #### Cool-down
-- 5 min: Standing hip flexor stretch (60s each side), supine hamstring stretch with band (45s each side), lying glute/piriformis stretch figure-four (45s each side), child's pose (60s).
+- 5 min of static stretching held 30–45 sec each: hip flexor stretch (kneeling lunge, lean forward) → standing hamstring stretch → figure-four glute stretch (lying on back) → gentle lower back knee-to-chest pull
 
-**Coach notes:** RIR (reps in reserve) should be 3–4 on every set today — these should feel well within your capacity. We are building the habit and the movement patterns, not chasing fatigue. If the goblet squat feels light at 16kg, that's exactly right for week one back.
+**Coach notes:** Keep the weights genuinely conservative this week — 11 kg should feel like RIR 4–5 (you could do 4–5 more reps). Movement quality is the entire goal. You're reinforcing motor patterns, not testing strength limits. The shoulder stays safe here because the goblet hold and RDL position place zero overhead or pushing demand on it — but if anything pulls in the shoulder, drop the goblet squat to a bodyweight squat and flag it immediately.
 
 ---
 
-### Sunday 3 January — Easy Spin (Aerobic Flush)
+### Sunday — Easy Aerobic Spin + Optional Short Run Walk
 
-**Sport:** Cycling indoor
-**Duration:** 30 min | **Planned TSS:** 11 | **Focus:** End-of-week aerobic consolidation; active recovery to clear metabolic by-products from the strength session without adding neural fatigue
+**Sport:** Indoor Cycling (primary) / Light movement
+**Duration:** 30 min | **Planned TSS:** 11 | **Focus:** Aerobic base consolidation and week-closing easy movement — third Z2 cycling stimulus, low stress, preparing the body for a slightly progressive week ahead
 
 #### Warm-up
-- 3 min easy pedalling below 88W, loosen up legs from the strength session two days prior.
+- 5 min easy spin, **50–80W**, settling in, HR below 145
 
 #### Main set
-- 22 min Z1–Z2 steady: 95–130W, cadence 88–94 rpm. Keep HR below 155bpm throughout. This is gentler than Monday's ride on purpose — it's a flush, not a build.
+- 20 min **Z2 aerobic: 106–141W**, cadence 85–90 rpm
+- By the third session of the week you should notice this feels more natural. HR at the same power is your feedback — if it's lower than Monday, your recovery is trending in the right direction
+- Keep power honest: if legs are heavy from Friday's strength session, hold 106–115W and don't force it
 
 #### Cool-down
-- 5 min easy spin to <88W. HR below 125bpm before stopping.
+- 5 min easy spin winding down, **50–70W**
 
-**Coach notes:** You may notice residual leg fatigue from Friday's strength work — that's normal and expected. The gentle pedalling accelerates recovery. Don't fight the fatigue with more power; let the legs spin freely and trust the process.
+**Coach notes:** This is the lightest possible session to close the week — its job is to cement the aerobic habit and flush the legs gently after Friday's strength work. If your sleep has improved by Sunday and you feel genuinely good, you can add 10 minutes of easy walking outside afterward (not running — just walking). That's the only optional addition. Everything else stays exactly as written.
 
 ---
 
@@ -112,13 +114,17 @@
 
 | Day | Session | TSS |
 |---|---|---|
-| Monday | Easy Spin 30min | 10 |
-| Wednesday | Easy Run 30min | 13 |
-| Friday | Strength: Lower Body & Core | 10 |
-| Sunday | Easy Spin (Flush) 30min | 11 |
-| **Total** | | **~44 TSS** |
+| Monday | Easy Aerobic Spin | 11 |
+| Tuesday | Rest | — |
+| Wednesday | Easy Aerobic Spin | 11 |
+| Thursday | Rest | — |
+| Friday | Lower Body & Core Strength | 10 |
+| Saturday | Rest | — |
+| Sunday | Easy Aerobic Spin | 11 |
+| **Total** | | **~43 TSS** |
 
-**Phase:** Build (modified to easy/aerobic-only given suppressed HRV and poor sleep recovery)
-**Coaching sentence:** This week is about re-establishing the habit of consistent training and giving your nervous system the low-stress aerobic stimulus it needs to bring HRV back toward baseline — when the recovery markers improve, we build; until then, easy and consistent wins.
+**Phase:** Base | **Weekly TSS Target:** ~43 | **Intensity distribution:** ~100% Z1-Z2 (appropriate for Week 1 with suppressed HRV — no quality sessions until recovery metrics recover toward baseline)
+
+> **Coaching summary:** This week is about one thing — establishing consistent, sustainable aerobic habit while respecting what your body is telling us. Three easy cycling sessions and one gentle strength session. No hard work, no running yet. The goal is to end Sunday feeling like training was something that helped you, not something that cost you. If you do that, next week we begin building.
 
 ---

@@ -1,38 +1,5 @@
 [
   {
-    "week_of": "2026-06-22",
-    "generated": "2026-06-16",
-    "phase": "peak",
-    "planned_tss": 70,
-    "last_7d_actual_tss": 0,
-    "last_28d_actual_tss": 79,
-    "ftp": 177,
-    "lthr": 173,
-    "sessions": [
-      {
-        "day": "Monday",
-        "sport": "cycling_indoor",
-        "name": "Aerobic Base Ride",
-        "planned_tss": 22,
-        "focus": "Reactivate aerobic system, Zone 2 only"
-      },
-      {
-        "day": "Wednesday",
-        "sport": "cycling_indoor",
-        "name": "Threshold Taste \u2014 2x6min",
-        "planned_tss": 28,
-        "focus": "Brief threshold stimulus, sweet-spot to low Z4"
-      },
-      {
-        "day": "Friday",
-        "sport": "strength",
-        "name": "Lower Body & Core",
-        "planned_tss": 20,
-        "focus": "Leg and core strength endurance, shoulder-safe"
-      }
-    ]
-  },
-  {
     "week_of": "2026-06-29",
     "generated": "2026-06-28",
     "phase": "recovery",
@@ -469,6 +436,46 @@
         "name": "Easy Spin \u2014 Aerobic Flush",
         "planned_tss": 11,
         "focus": "End-of-week aerobic consolidation and active recovery; clear metabolic by-products from strength session without adding neural fatigue"
+      }
+    ]
+  },
+  {
+    "week_of": "2026-12-21",
+    "generated": "2026-12-21",
+    "phase": "base",
+    "planned_tss": 43,
+    "last_7d_actual_tss": 0,
+    "last_28d_actual_tss": 0,
+    "ftp": 177,
+    "lthr": 173,
+    "sessions": [
+      {
+        "day": "Monday",
+        "sport": "cycling_indoor",
+        "name": "Easy Aerobic Spin",
+        "planned_tss": 11,
+        "focus": "Parasympathetic stimulation and aerobic base activation at Z2 \u2014 mitochondrial stimulus without stressing an under-recovered nervous system"
+      },
+      {
+        "day": "Wednesday",
+        "sport": "cycling_indoor",
+        "name": "Easy Aerobic Spin",
+        "planned_tss": 11,
+        "focus": "Aerobic base consolidation \u2014 second Z2 stimulus to reinforce mitochondrial and capillary adaptations with one full rest day recovery between sessions"
+      },
+      {
+        "day": "Friday",
+        "sport": "strength",
+        "name": "Lower Body & Core \u2014 Foundation",
+        "planned_tss": 10,
+        "focus": "Neuromuscular recruitment and posterior chain strength \u2014 compound lower-body movements building hip extension power and single-leg stability transferable to cycling, shoulder-safe throughout"
+      },
+      {
+        "day": "Sunday",
+        "sport": "cycling_indoor",
+        "name": "Easy Aerobic Spin \u2014 Week Close",
+        "planned_tss": 11,
+        "focus": "Aerobic base consolidation and week-closing easy movement \u2014 third Z2 cycling stimulus, low neural cost, flushing legs after Friday strength session and preparing for progressive week ahead"
       }
     ]
   }
